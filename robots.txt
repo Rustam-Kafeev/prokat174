@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /личный-кабинет/
+Sitemap: https://аренда-джили-челябинск.рф/sitemap.xml
+Host: аренда-джили-челябинск.рф

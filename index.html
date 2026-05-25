@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>Аренда Geely Cityray 2024 в Челябинске | Прокат авто от 10 000 ₽/сутки</title>
+    <meta name="description"
+        content="Аренда нового Geely Cityray 2024 года в Челябинске. Стильный городской кроссовер. Цена проката 10 000 рублей в сутки. Залог 50 000 ₽. Без скрытых платежей, КАСКО, подача авто. Стаж от 10 лет.">
+    <meta name="keywords"
+        content="аренда geely cityray челябинск, прокат джили ситирей 2024, аренда авто челябинск, geely cityray прокат, взять в аренду джили ситирей, цена аренды авто челябинск, аренда кроссовера челябинск">
+    <link rel="canonical" href="https://аренда-джили-челябинск.рф/">
+    <meta property="og:title" content="Аренда Geely Cityray 2024 в Челябинске — 10 000 ₽/сутки">
+    <meta property="og:description"
+        content="Новый Geely Cityray 2024 года, полный бак, КАСКО. Забронируйте по телефону или в мессенджере.">
+        <!-- Favicon SVG (автомобиль в круге) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23fbbf24' stroke='%230f172a' stroke-width='4'/><path d='M25 55 L30 45 L70 45 L75 55 L80 55 L80 65 L75 65 L72 62 L28 62 L25 65 L20 65 L20 55 Z' fill='%230f172a'/><circle cx='35' cy='67' r='5' fill='%23ffffff' stroke='%230f172a' stroke-width='2'/><circle cx='65' cy='67' r='5' fill='%23ffffff' stroke='%230f172a' stroke-width='2'/></svg>">
+    <!-- Для iOS и Android (иконка на рабочем столе) -->
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%23fbbf24' stroke='%230f172a' stroke-width='4'/><path d='M25 55 L30 45 L70 45 L75 55 L80 55 L80 65 L75 65 L72 62 L28 62 L25 65 L20 65 L20 55 Z' fill='%230f172a'/><circle cx='35' cy='67' r='5' fill='%23ffffff' stroke='%230f172a' stroke-width='2'/><circle cx='65' cy='67' r='5' fill='%23ffffff' stroke='%230f172a' stroke-width='2'/></svg>">
+    <meta name="theme-color" content="#fbbf24">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+            font-family: system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+            color: #1e293b;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 960px;
+            background: #ffffff;
+            min-height: 100vh;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.05);
+            padding: 0 16px 30px;
+        }
+
+        header {
+            padding: 20px 0 10px;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .logo span {
+            background: #fbbf24;
+            padding: 4px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #000;
+        }
+
+        .city-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #f1f5f9;
+            padding: 6px 18px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #334155;
+            margin-top: 10px;
+        }
+
+        .gallery {
+            margin: 24px 0 20px;
+            border-radius: 28px;
+            overflow: hidden;
+            position: relative;
+            background: #e2e8f0;
+            aspect-ratio: 16/10;
+            box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.1);
+        }
+
+        .slides {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.3s ease;
+        }
+
+        .slide {
+            min-width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: #64748b;
+            background-color: #cbd5e1;
+            cursor: pointer;
+        }
+
+        .gallery-nav {
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 8px;
+            background: rgba(0, 0, 0, 0.4);
+            padding: 6px 14px;
+            border-radius: 20px;
+        }
+
+        .gallery-dot {
+            width: 10px;
+            height: 10px;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.5;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .gallery-dot.active {
+            opacity: 1;
+            background: #fbbf24;
+            transform: scale(1.2);
+        }
+
+        .gallery-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            font-size: 1.3rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1e293b;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            z-index: 5;
+        }
+
+        .prev {
+            left: 10px;
+        }
+
+        .next {
+            right: 10px;
+        }
+
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.95);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            border-radius: 16px;
+            box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 2.5rem;
+            color: white;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .lightbox-prev,
+        .lightbox-next {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: none;
+            font-size: 2rem;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+
+        .lightbox-prev {
+            left: 20px;
+        }
+
+        .lightbox-next {
+            right: 20px;
+        }
+
+        .car-card {
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+            border-radius: 32px;
+            padding: 24px 20px;
+            box-shadow: 0 20px 35px -8px rgba(0, 0, 0, 0.08), 0 0 0 1px rgba(0, 0, 0, 0.02);
+            margin-bottom: 20px;
+        }
+
+        .car-title {
+            font-size: 2rem;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 6px;
+        }
+
+        .car-subtitle {
+            color: #475569;
+            font-size: 1rem;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .price-block {
+            display: flex;
+            align-items: baseline;
+            gap: 6px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #0f172a;
+            letter-spacing: -1px;
+        }
+
+        .price-period {
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .features-grid {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+
+        .feature-item {
+            background: #f1f5f9;
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #1e293b;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: #fbbf24;
+            color: #0f172a;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 16px 20px;
+            border-radius: 18px;
+            text-decoration: none;
+            transition: 0.2s;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 8px 18px -6px rgba(251, 191, 36, 0.4);
+        }
+
+        .btn-outline {
+            background: white;
+            color: #1e293b;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+            border: 1px solid #e2e8f0;
+        }
+
+        .messenger-btns {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .messenger-btns .btn {
+            flex: 1;
+            font-size: 0.95rem;
+            padding: 14px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        .section-title {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin: 24px 0 16px;
+        }
+
+        .adv-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 10px;
+        }
+
+        .adv-item {
+            background: #f8fafc;
+            padding: 14px 16px;
+            border-radius: 18px;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .adv-icon {
+            font-size: 1.4rem;
+            background: white;
+            border-radius: 12px;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.02);
+        }
+
+        .conditions p {
+            background: #fff7ed;
+            padding: 14px 18px;
+            border-radius: 18px;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            color: #7c2d12;
+            border-left: 4px solid #f97316;
+        }
+
+        .contacts {
+            background: #0f172a;
+            color: white;
+            border-radius: 32px;
+            padding: 24px;
+            margin-top: 20px;
+        }
+
+        .contacts a {
+            color: #fbbf24;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .phone-big {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .map-container {
+            margin-top: 20px;
+            border-radius: 24px;
+            overflow: hidden;
+            height: 300px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        footer {
+            text-align: center;
+            padding: 24px 0 10px;
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 0 32px 40px;
+            }
+
+            .car-card {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 20px;
+                align-items: center;
+            }
+
+            .gallery {
+                flex: 1 1 55%;
+                margin: 0;
+            }
+
+            .car-details {
+                flex: 1 1 40%;
+            }
+
+            .btn-group {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .btn-group .btn {
+                flex: 1;
+            }
+
+            .messenger-btns {
+                width: 100%;
+            }
+
+            .advantages-grid {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">🚙 Prokat174 <span>Челябинск</span></div>
+            <div class="city-badge">📍 Челябинск • прокат авто</div>
+        </header>
+
+        <main>
+            <div class="gallery" id="gallery">
+                <div class="slides" id="slides">
+                    <div class="slide" style="background-image: url('image/6.jpg');" data-full="image/6.jpg"></div>
+                    <div class="slide" style="background-image: url('image/2.jpg');" data-full="image/2.jpg"></div>
+                    <div class="slide" style="background-image: url('image/3.jpg');" data-full="image/3.jpg"></div>
+                    <div class="slide" style="background-image: url('image/4.jpg');" data-full="image/4.jpg"></div>
+                    <div class="slide" style="background-image: url('image/5.jpg');" data-full="image/5.jpg"></div>
+                    <div class="slide" style="background-image: url('image/1.jpg');" data-full="image/1.jpg"></div>
+                    <div class="slide" style="background-image: url('image/7.jpg');" data-full="image/7.jpg"></div>
+                    <div class="slide" style="background-image: url('image/8.jpg');" data-full="image/8.jpg"></div>
+                    <div class="slide" style="background-image: url('image/9.jpg');" data-full="image/9.jpg"></div>
+                    <div class="slide" style="background-image: url('image/1.jpg');" data-full="image/1.jpg"></div>
+                </div>
+                <button class="gallery-arrow prev" id="prevBtn">‹</button>
+                <button class="gallery-arrow next" id="nextBtn">›</button>
+                <div class="gallery-nav" id="dots"></div>
+            </div>
+
+            <div class="lightbox" id="lightbox">
+                <button class="lightbox-close" id="lightboxClose">&times;</button>
+                <button class="lightbox-prev" id="lightboxPrev">‹</button>
+                <button class="lightbox-next" id="lightboxNext">›</button>
+                <img id="lightboxImg" src="" alt="Полноэкранное фото">
+            </div>
+
+            <section class="car-card">
+                <div class="car-details">
+                    <h1 class="car-title">Geely Cityray</h1>
+                    <div class="car-subtitle"><span>2024 год</span> • <span>Кроссовер</span> • <span>Бензин</span></div>
+                    <div class="price-block"><span class="price">10 000 ₽</span><span class="price-period">/
+                            сутки</span></div>
+                    <div class="features-grid">
+                        <span class="feature-item">⚡ Автомат</span>
+                        <span class="feature-item">⛽ 6.5 л/100 км</span>
+                        <span class="feature-item">🛡️ КАСКО</span>
+                        <span class="feature-item">❄️ Климат-контроль</span>
+                    </div>
+                    <div class="btn-group">
+                        <a href="tel:+79049731180" class="btn">📞 Позвонить</a>
+                        <div class="messenger-btns">
+                            <a href="https://wa.me/79049731180?text=Здравствуйте%2C%20интересует%20аренда%20Geely%20Cityray%20в%20Челябинске"
+                                class="btn btn-outline" target="_blank" rel="noopener">💬 WhatsApp</a>
+                            <!-- Кнопка Max (замените ссылку на актуальную, если требуется) -->
+                            <a href="https://max.ru/chat?phone=79049731180" class="btn btn-outline" target="_blank"
+                                rel="noopener">💎 Max</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="advantages">
+                <h2 class="section-title">Почему выбирают наш Geely Cityray</h2>
+                <div class="adv-list advantages-grid">
+                    <div class="adv-item">
+                        <div class="adv-icon">✅</div>
+                        <div><strong>Автомобиль 2024 года</strong><br>Новый Geely Cityray, идеальное техническое
+                            состояние.</div>
+                    </div>
+                    <div class="adv-item">
+                        <div class="adv-icon">📍</div>
+                        <div><strong>Подача по Челябинску</strong><br>Привезем на ул. Кудрявцева, 32а или в любую точку
+                            города.</div>
+                    </div>
+                    <div class="adv-item">
+                        <div class="adv-icon">💰</div>
+                        <div><strong>Прозрачная цена</strong><br>10 000 рублей в сутки, полный бак, без скрытых
+                            комиссий.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conditions">
+                <h2 class="section-title">Условия проката</h2>
+                <p>🚗 Стаж вождения от <strong>10 лет</strong>, возраст от 30 лет.</p>
+                <p>📏 Ограничение пробега: <strong>150 км/сутки</strong> (свыше – 70 ₽/км).</p>
+                <p>🔐 Залог <strong>50 000 ₽</strong> (возвращается после аренды).</p>
+                <p>🪪 Необходимы паспорт и водительское удостоверение.</p>
+            </div>
+
+            <div class="contacts" id="contact">
+                <h2 style="color:white; margin-bottom:16px;">Контакты в Челябинске</h2>
+                <p style="font-size:1.2rem;">📞 <a href="tel:+79049731180" class="phone-big">+7 (904) 973-11-80</a></p>
+                <p>📍 Адрес: Челябинск, ул. Кудрявцева, д. 32а</p>
+                <p>🕒 Ежедневно с 9:00 до 21:00</p>
+                <p style="margin-top:12px;">Аренда Geely Cityray — быстро, надёжно, с КАСКО.</p>
+                <div class="map-container">
+                    <iframe
+                        src="https://yandex.ru/map-widget/v1/?ll=61.4260%2C55.1768&z=17&pt=61.4260,55.1768,pm2rdl&l=map"></iframe>
+                </div>
+            </div>
+        </main>
+        <footer>© 2025 Прокат авто в Челябинске. Аренда Geely Cityray 2024. Все цены в рублях за сутки.</footer>
+    </div>
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "AutoRental",
+            "name": "Прокат Geely Cityray в Челябинске",
+            "description": "Аренда Geely Cityray 2024 года в Челябинске. Цена 10 000 рублей в сутки, залог 50000 руб.",
+            "url": "https://аренда-джили-челябинск.рф",
+            "telephone": "+79049731180",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Челябинск",
+                "streetAddress": "ул. Кудрявцева, д. 32а"
+            },
+            "priceRange": "10000RUB",
+            "areaServed": { "@type": "City", "name": "Челябинск" },
+            "makesOffer": {
+                "@type": "Offer",
+                "itemOffered": {
+                    "@type": "Car",
+                    "name": "Geely Cityray 2024",
+                    "brand": "Geely",
+                    "model": "Cityray",
+                    "vehicleModelDate": "2024",
+                    "fuelType": "Бензин"
+                },
+                "price": "10000",
+                "priceCurrency": "RUB"
+            }
+        }
+    </script>
+
+    <script>
+        (function () {
+            const slidesContainer = document.getElementById('slides');
+            const slides = document.querySelectorAll('.slide');
+            const dotsContainer = document.getElementById('dots');
+            const prevBtn = document.getElementById('prevBtn');
+            const nextBtn = document.getElementById('nextBtn');
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightboxImg');
+            const lightboxClose = document.getElementById('lightboxClose');
+            const lightboxPrev = document.getElementById('lightboxPrev');
+            const lightboxNext = document.getElementById('lightboxNext');
+            let currentIndex = 0;
+            let lightboxIndex = 0;
+
+            slides.forEach((_, idx) => {
+                const dot = document.createElement('span');
+                dot.className = 'gallery-dot';
+                dot.dataset.index = idx;
+                dot.addEventListener('click', () => goToSlide(idx));
+                dotsContainer.appendChild(dot);
+            });
+            const dots = document.querySelectorAll('.gallery-dot');
+
+            function updateSlider() {
+                slidesContainer.style.transform = `translateX(-${currentIndex * 100}%)`;
+                dots.forEach((d, i) => d.classList.toggle('active', i === currentIndex));
+            }
+
+            function goToSlide(index) {
+                if (index < 0) index = slides.length - 1;
+                if (index >= slides.length) index = 0;
+                currentIndex = index;
+                updateSlider();
+            }
+
+            prevBtn.addEventListener('click', () => goToSlide(currentIndex - 1));
+            nextBtn.addEventListener('click', () => goToSlide(currentIndex + 1));
+
+            slides.forEach((slide, idx) => {
+                slide.addEventListener('click', () => {
+                    lightboxIndex = idx;
+                    openLightbox(lightboxIndex);
+                });
+            });
+
+            function openLightbox(index) {
+                lightboxImg.src = slides[index].dataset.full || '';
+                lightbox.style.display = 'flex';
+                lightboxIndex = index;
+            }
+
+            function closeLightbox() { lightbox.style.display = 'none'; }
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+
+            lightboxPrev.addEventListener('click', (e) => {
+                e.stopPropagation();
+                lightboxIndex = (lightboxIndex - 1 + slides.length) % slides.length;
+                lightboxImg.src = slides[lightboxIndex].dataset.full || '';
+            });
+            lightboxNext.addEventListener('click', (e) => {
+                e.stopPropagation();
+                lightboxIndex = (lightboxIndex + 1) % slides.length;
+                lightboxImg.src = slides[lightboxIndex].dataset.full || '';
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (lightbox.style.display === 'flex') {
+                    if (e.key === 'ArrowLeft') lightboxPrev.click();
+                    if (e.key === 'ArrowRight') lightboxNext.click();
+                    if (e.key === 'Escape') closeLightbox();
+                }
+            });
+
+            updateSlider();
+        })();
+    </script>
+</body>
+
+</html>
